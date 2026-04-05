@@ -1,4 +1,13 @@
-<?php
-declare(strict_types=1);
+<?php include 'includes/head.php'; ?>
+<?php include 'includes/header.php'; ?>
 
-echo "<h1>MGCT Site funcionando en XAMPP</h1>";
+<main>
+    <?php include 'includes/hero.php'; ?>
+    <?php include 'includes/about.php'; ?>
+    <?php include 'includes/services.php'; ?>
+    <?php include 'includes/projects.php'; ?>
+    <?php include 'includes/metrics.php'; ?>
+    <?php include 'includes/contact.php'; ?>
+</main>
+
+<?php include 'includes/footer.php'; ?>
